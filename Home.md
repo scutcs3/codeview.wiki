@@ -9,7 +9,7 @@
 
 ### 前端
 
-使用vue-cli初始化工程，基于vue3，组件库采用[element](https://element-plus.gitee.io/#/zh-CN)。
+使用vue-cli初始化工程，基于vue3，组件库采用[element-plus](https://element-plus.gitee.io/#/zh-CN)。
 
 代码编辑器预计使用[Monaco Editor](https://microsoft.github.io/monaco-editor/index.html)
 
