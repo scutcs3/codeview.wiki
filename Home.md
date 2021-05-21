@@ -13,7 +13,7 @@
 
 代码编辑器预计使用[Monaco Editor](https://microsoft.github.io/monaco-editor/index.html)
 
-网络请求暂时使用原生接口[fetch](https://developer.mozilla.org/zh-CN/docs/Web/API/Fetch_API/Using_Fetch)
+网络请求使用[axios](https://github.com/axios/axios)
 
 ### 后端
 
