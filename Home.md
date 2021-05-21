@@ -18,3 +18,8 @@
 ### 后端
 
 使用框架[expressjs](https://expressjs.com/zh-cn/starter/installing.html)搭建后台。
+
+后台接口单元测试使用
+- http测试[SuperTest](https://github.com/visionmedia/supertest)
+- 单元测试框架[Mocha](https://mochajs.org/)
+- 断言库[Should](https://shouldjs.github.io/)
