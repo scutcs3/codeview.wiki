@@ -11,7 +11,7 @@
 
 使用vue-cli初始化工程，基于vue3，组件库采用[element-plus](https://element-plus.gitee.io/#/zh-CN)。
 
-代码编辑器预计使用[Monaco Editor](https://microsoft.github.io/monaco-editor/index.html)
+代码编辑器使用[Monaco Editor](https://microsoft.github.io/monaco-editor/index.html)
 
 网络请求使用[axios](https://github.com/axios/axios)
 
